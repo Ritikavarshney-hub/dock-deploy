@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+docker
+sqlalchemy>=2.0
+alembic
+psycopg[binary]
+pydantic-settings
+email-validator
+python-jose[cryptography]
+bcrypt
+python-multipart
+jinja2
